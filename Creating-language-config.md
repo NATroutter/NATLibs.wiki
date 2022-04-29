@@ -35,14 +35,6 @@ public enum Translations implements TranslationTemplate {
 ````
 
 ````java
-import net.natroutter.natlibs.NATLibs;
-import net.natroutter.natlibs.handlers.LangHandler.language.Language;
-import net.natroutter.natlibs.handlers.LangHandler.language.langManager;
-import org.bukkit.entity.Player;
-import org.bukkit.event.EventHandler;
-import org.bukkit.event.Listener;
-import org.bukkit.event.player.PlayerJoinEvent;
-import org.bukkit.plugin.java.JavaPlugin;
 
 public class Example extends JavaPlugin implements Listener {
 
