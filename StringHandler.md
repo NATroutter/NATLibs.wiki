@@ -1,11 +1,6 @@
 ## StringHandler
 
 ````java
-import net.natroutter.natlibs.utilities.StringHandler;
-import org.bukkit.entity.Player;
-
-import java.util.List;
-
 public class Example extends JavaPlugin {
 
 
