@@ -8,6 +8,3 @@ easier and faster way to do things in code I have made this library mainly
 for my personal use but if you want to use it feel free to do so
 
 </div>
-
-## Wiki table of content
-- [[Getting-Started|Getting-Started]]
