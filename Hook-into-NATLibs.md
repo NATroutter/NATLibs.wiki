@@ -7,7 +7,7 @@ Then you can look examples from this wiki or read Javadoc [here](https://hub.nat
 ````xml
 <repository>
     <id>NAT-Software</id>
-    <url>https://hub.natg/nexus/repository/NAT-Software/</url>
+    <url>https://hub.nat.gg/nexus/repository/NAT-Software/</url>
 </repository>
 ````
 
@@ -18,7 +18,7 @@ Replace `{VERSION}` with the version listed at the top of this page.
     <groupId>net.natroutter</groupId>
     <artifactId>NATLibs</artifactId>
     <version>{VERSION}</version>
-
+    <scope>provided</scope>
 </dependency>
 ````
 ### Add dependency to your plugin.yml
