@@ -10,6 +10,7 @@ your resource folder should look something like this
 ````yml
 Prefix_mapping: "&5English Prefix &8§&> "
 Test_mapping: "&7Testing message"
+SimpleText: "&7Simple text";
 subconfig:
   field1: "§4subconfig_field1_value"
 ````
@@ -19,15 +20,20 @@ subconfig:
 public enum Translations implements TranslationTemplate {
     PREFIX("Prefix_mapping"),
     TEST("Test_mapping"),
+    SimpleText,
     sub_field1("subconfig.field1");
 
-    private String path;
+    private String path = null;
+    Translations() {}
     Translations(String path) {
         this.path = path;
     }
     
     @Override
     public TranslationKey getKey() {
+        if (path == null) {
+            return TranslationKey.of(this.name());
+        }
         return TranslationKey.of(this.path);
     }
 
