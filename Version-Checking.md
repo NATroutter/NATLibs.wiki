@@ -45,7 +45,7 @@ $data["success"] = false;
 $data["update"] = false;
 $data["error"] = "none";
 $data["version"] = "none";
-$data["updateURL"] = "https://plugins.nat.gg/plugin/";
+$data["updateURL"] = "https://example.com/plugin/";
 
 if (!isset($_GET['plugin'])) {
 	$data["error"] = "Invalid plugin argument!";
