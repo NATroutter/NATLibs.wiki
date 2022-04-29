@@ -13,6 +13,7 @@
 - **[[Creating config]]**
 - **[[Creating language config]]**
   - ### Utilities
+    - **[[Common Utilities]]**
     - **[[MojangAPI]]**
     - **[[SkullCreator]]**
     - **[[StringHandler]]**
