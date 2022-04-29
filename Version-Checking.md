@@ -3,6 +3,8 @@
 ````java
 public class Example extends JavaPlugin {
 
+    ConsoleCommandSender console = Bukkit.getConsoleSender();
+
     @Override
     public void onEnable() {
         //First %s needs to be plugin name!
