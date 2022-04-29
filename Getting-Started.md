@@ -3,7 +3,7 @@
 First of all you need to add this maven repository and dependency  
 Then you can look examples from this wiki or read Javadoc [here](https://hub.nat.gg/javadoc/latest.php?project=natlibs)
 
-## Maven Repository:
+### Maven Repository:
 ````xml
 <repository>
     <id>NAT-Software</id>
@@ -11,7 +11,7 @@ Then you can look examples from this wiki or read Javadoc [here](https://hub.nat
 </repository>
 ````
 
-## Maven Dependency:
+### Maven Dependency:
 Replace `{VERSION}` with the version listed at the top of this page.
 ````xml
 <dependency>
@@ -21,7 +21,7 @@ Replace `{VERSION}` with the version listed at the top of this page.
 
 </dependency>
 ````
-## Add dependency to your plugin.yml
+### Add dependency to your plugin.yml
 ````yaml
 name: ExamplePlugin
 version: 1.0
