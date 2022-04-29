@@ -1,4 +1,4 @@
 ### Setup
-**[[Table of content|Home]]**
+**[[Main page|Home]]**
 
 **[[Hook into NATLibs]]**
