@@ -1,12 +1,6 @@
 ## Common Utilities
 
 ````java
-import net.natroutter.natlibs.objects.BaseItem;
-import net.natroutter.natlibs.utilities.Utilities;
-import org.bukkit.Location;
-import org.bukkit.Material;
-import org.bukkit.World;
-
 public class Example extends JavaPlugin {
 
     Utilities utils = new Utilities(this);
