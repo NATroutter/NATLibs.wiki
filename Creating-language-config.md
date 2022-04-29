@@ -49,7 +49,11 @@ public class Example extends JavaPlugin implements Listener {
 
   @Override
   public void onEnable() {
-    lang = new langManager(this, Language.getFromKey("en_us"));
+    Optional<Language> language = Language.getFromKey(LanguageKey.of("fi_fi"));
+    this.lang = language.map(value -> new LangManager(instance, value)).orElseGet(() -> {
+        console.sendMessage("§4["+instance.getName()+"][Lang] §cLanguage file defined in config not found, Using default!");
+        return new LangManager(instance, Language.ENGLISH);
+    });
   }
 
   @EventHandler
