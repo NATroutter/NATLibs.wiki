@@ -4,7 +4,7 @@
 - **[[Installing NATLibs]]**  
 - **[[Hook into NATLibs]]**  
 
-## Usage
+### Usage
 - **[[Creating a gui]]** 
 - **[[Hooking other plugins]]**  
 - **[[Creating new items]]**  
