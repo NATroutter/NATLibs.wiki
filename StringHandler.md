@@ -5,7 +5,7 @@ public class Example extends JavaPlugin {
 
 
     public void someMethod() {
-        StringHandler msg = new StringHandler("Your message with place holders example %this%");
+        StringHandler msg = new StringHandler("Your message with or without placeholders example %this%");
         msg.replaceAll("%this%", "this is the replacement"); //replace all placeholders from message
         msg.replace("%var2%", "replaced!"); //replace only 1 placeholder from message
         msg.setPrefix("Prefix > "); //Set prefix for this message
