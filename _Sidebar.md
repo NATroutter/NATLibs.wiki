@@ -12,11 +12,11 @@
 - **[[Licence Checking]]**
 - **[[Creating config]]**
 - **[[Creating language config]]**
-   - ### Utilities
-     - **[[MojangAPI]]**
-     - **[[SkullCreator]]**
-     - **[[StringHandler]]**
-     - **[[Cuboid]]**
-     - **[[Spawning Particles]]**
-   - ### Events
-     - **[[PlayerJumpEvent]]**
+  - ### Utilities
+    - **[[MojangAPI]]**
+    - **[[SkullCreator]]**
+    - **[[StringHandler]]**
+    - **[[Cuboid]]**
+    - **[[Spawning Particles]]**
+  - ### Events
+    - **[[PlayerJumpEvent]]**
