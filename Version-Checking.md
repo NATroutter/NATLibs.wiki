@@ -48,16 +48,12 @@ $data["version"] = "none";
 $data["updateURL"] = "https://plugins.nat.gg/plugin/";
 
 if (!isset($_GET['plugin'])) {
-	$data["success"] = false;
 	$data["error"] = "Invalid plugin argument!";
-	$data["version"] = "error";
 	echo json_encode($data);
 	return;
 }
 if (!isset($_GET['version'])) {
-	$data["success"] = false;
 	$data["error"] = "Invalid version argument!";
-	$data["version"] = "error";
 	echo json_encode($data);
 	return;
 }
@@ -68,7 +64,6 @@ if (isset($plugin) && strlen($plugin) > 0) {
 	if (isset($version) && strlen($version) > 0) {
 
 		$data["success"] = true;
-		$data["version"] = "none";
 
 		foreach ($plugins as $key => $value) {
 			if (strtolower($key) == strtolower($plugin)) {
@@ -82,17 +77,14 @@ if (isset($plugin) && strlen($plugin) > 0) {
 			}
 		}
 	} else {
-		$data["success"] = false;
 		$data["error"] = "Invalid version!";
-		$data["version"] = "error";
 		echo json_encode($data);
 		return;
 	}
 } else {
-	$data["success"] = false;
 	$data["error"] = "Invalid plugin!";
-	$data["version"] = "error";
 	echo json_encode($data);
 	return;
 }
+
 ````
