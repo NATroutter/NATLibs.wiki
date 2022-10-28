@@ -15,10 +15,10 @@ Then you can look examples from this wiki or read Javadoc [here](https://hub.nat
 Replace `{VERSION}` with the version listed at the top of this page.
 ````xml
 <dependency>
-    <groupId>net.natroutter</groupId>
-    <artifactId>NATLibs</artifactId>
-    <version>{VERSION}</version>
-    <scope>provided</scope>
+  <groupId>fi.natroutter</groupId>
+  <artifactId>natlibs</artifactId>
+  <version>3.0.0</version>
+  <scope>provided</scope>
 </dependency>
 ````
 ### Add dependency to your plugin.yml
